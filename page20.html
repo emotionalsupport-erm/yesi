@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fidel V. Ramos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-background: #03222e;
+      --color-panel: #073a4d;
+      --color-border: #1f7fa3;
+      --color-accent: #22d3ee;
+      --color-light: #8aeaff;
+      --color-text: #e0f8ff;
+      --color-muted: #8bc4d6;
+
+      --font-heading: "Playfair Display", Georgia, serif;
+      --font-body: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--color-background);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .header {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--color-border);
+      background: radial-gradient(ellipse at 80% 0%, rgba(34, 211, 238, 0.3), transparent 60%);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .name {
+      font-family: var(--font-heading);
+      font-weight: 900;
+      font-size: clamp(3.2rem, 11vw, 6.6rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: #fff;
+      text-shadow: 0 0 40px rgba(34, 211, 238, 0.5);
+    }
+
+    .title {
+      margin-top: 24px;
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: var(--color-light);
+    }
+
+    .dates {
+      margin-top: 8px;
+      font-size: 1.1rem;
+      color: var(--color-muted);
+    }
+
+    .portrait {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border: 2px solid var(--color-accent);
+      border-radius: 200px 200px 8px 8px;
+      overflow: hidden;
+      background: linear-gradient(160deg, var(--color-panel), #052e3e);
+      box-shadow: 0 0 0 8px rgba(34, 211, 238, 0.12), 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .portrait-placeholder {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-heading);
+      font-weight: 900;
+      font-size: 5rem;
+      color: var(--color-border);
+    }
+
+    .portrait img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .facts {
+      padding: 56px 0;
+    }
+
+    .facts-list {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 18px 24px;
+    }
+
+    .facts-list dt {
+      font-family: var(--font-heading);
+      font-weight: 900;
+      font-size: 1.15rem;
+      color: var(--color-accent);
+    }
+
+    .footer {
+      padding: 24px 0 56px;
+      border-top: 1px solid var(--color-border);
+      font-size: 1rem;
+      color: var(--color-muted);
+    }
+
+    @media (max-width: 680px) {
+      .hero { grid-template-columns: 1fr; }
+      .portrait { max-width: 300px; }
+      .facts-list { grid-template-columns: 1fr; gap: 2px; }
+      .facts-list dd { margin-bottom: 14px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container hero">
+      <div class="hero-text">
+        <h1 class="name">Fidel V. Ramos</h1>
+        <p class="title">Twelfth President of the Philippines</p>
+        <p class="dates">March 18, 1928 – July 31, 2022</p>
+      </div>
+
+      <figure class="portrait">
+        <span class="portrait-placeholder">FR</span>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Fidel_Valdez_Ramos_Official_Photo_as_President_of_the_Philippines_%281995%29.jpg" alt="Portrait of Fidel V. Ramos" onerror="this.remove()">
+      </figure>
+    </div>
+  </header>
+
+  <main class="container facts">
+    <dl class="facts-list">
+      <dt>Born</dt>
+      <dd>Lingayen, Pangasinan</dd>
+      <dt>Role</dt>
+      <dd>Army general and twelfth president of the Philippines</dd>
+      <dt>Office</dt>
+      <dd>1992–1998, Republic of the Philippines</dd>
+      <dt>Known for</dt>
+      <dd>Opening up the economy under "Philippines 2000" and signing a 1996 peace agreement with Muslim separatists</dd>
+    </dl>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Fidel V. Ramos · Brief profile</div>
+  </footer>
+
+</body>
+</html>
