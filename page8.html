@@ -126,6 +126,57 @@
   @media (prefers-reduced-motion:reduce){
     .leaves{display:none;}
   }
+
+  .go-button-wrap{
+    padding:0 1.5rem 4.5rem;
+  }
+  .go-button{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    max-width:520px;
+    margin:0 auto;
+    padding:22px 30px;
+    text-decoration:none;
+    font-family:inherit;
+    font-weight:700;
+    font-size:1.15rem;
+    letter-spacing:0.02em;
+    color:var(--gold-bright, #f1dc9a);
+    background:linear-gradient(160deg, var(--jade-mid, #1d3a24), var(--jade-deep, #14291a));
+    border:1px solid var(--gold, #d4af6a);
+    outline:1px solid rgba(212,175,106,0.4);
+    outline-offset:-8px;
+    box-shadow:0 10px 26px rgba(0,0,0,0.3);
+    transition:border-color 0.3s, color 0.3s, filter 0.3s;
+  }
+  .go-button svg{
+    flex-shrink:0;
+    width:56px;
+    height:20px;
+    stroke:var(--gold, #d4af6a);
+    fill:none;
+    stroke-width:1.6;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+    transition:transform 0.3s, stroke 0.3s;
+  }
+  .go-button:hover,
+  .go-button:focus-visible{
+    color:#fff3c4;
+    border-color:var(--gold-bright, #f1dc9a);
+    filter:brightness(1.12);
+  }
+  .go-button:hover svg,
+  .go-button:focus-visible svg{
+    transform:translateX(8px);
+    stroke:#fff3c4;
+  }
+  @media (max-width:520px){
+    .go-button{font-size:1rem; padding:18px 22px;}
+    .go-button svg{width:40px;}
+  }
 </style>
 </head>
 <body>
@@ -227,6 +278,16 @@
 </section>
 
 </main>
+
+
+<div class="go-button-wrap">
+  <a class="go-button" href="page9.html">
+    <span>Go to the Presidents of the Philippines</span>
+    <svg viewBox="0 0 56 20" aria-hidden="true">
+      <path d="M2 10 H52 M44 3 L52 10 L44 17"/>
+    </svg>
+  </a>
+</div>
 
 <div class="trim"></div>
 <footer>
